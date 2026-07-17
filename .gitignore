@@ -1,0 +1,8 @@
+# Local configuration and secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Local PowerShell configuration
+config.local.json
